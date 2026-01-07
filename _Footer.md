@@ -1,1 +1,1 @@
-## SDL3 is a external dependencies which is the backbone to Ludas, more on SDL > [Website](https://www.libsdl.org/)
+## SDL3 is a external dependency which is the backbone to Ludas, more on SDL > [Website](https://www.libsdl.org/)
