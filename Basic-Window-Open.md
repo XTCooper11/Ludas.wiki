@@ -1,5 +1,5 @@
 # Basic Window Open
-This script ONLY open a window and renders background color but nothing else this is the most **basic** code:
+This script ONLY opens a window and renders background color but nothing else this is the most **basic** code:
 > Having the ```#define LUDAS_INSTANCE``` at the top is VERY important
 ```cpp
 #define LUDAS_INSTANCE // Cant stress how important
