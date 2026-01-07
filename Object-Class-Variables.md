@@ -1,5 +1,5 @@
 # Object Class Variables
-## Float position information
+##Positions (All Floats)
 - xcord - default 0: the x position of the object
 - ycord - default 0: the y position of the object
 - w - default 50: the width of the object
