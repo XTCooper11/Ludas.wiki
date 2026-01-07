@@ -6,7 +6,6 @@
 Same as 'SDL_Log()' or 'std::cout << "Hello World";'
 Outputs to the console
 
----
 ## Application management
 **bool StartLudas(const char* title, int w, int h, uint32_t flags, const char* APIChoice)**
 - title: name the window, literally anything
