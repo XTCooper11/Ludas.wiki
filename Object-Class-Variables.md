@@ -8,7 +8,7 @@
 - angle - default 0: used to tell the rotation of the object, update it to spin a object in place
 
 ## Looks
-- texture - default NULL: How the object will appear as a 2D image > **CHANGE THE TEXTURE THERE WILL BE UNINTEDNED CONSEQUENCES IF LEFT NULL**
+- texture - default NULL: How the object will appear as a 2D image > **CHANGE THE TEXTURE THERE WILL BE UNINTEDNED CONSEQUENCES IF LEFT NULL AND CAN NOT JUST BE SET TO A IMAGE USE THE "SetTexturePNG()" FUNCTION FOR PNG'S**
 - color - default { 255,255,255,255 }: This is a 4 int array used to describe the RGBA of a object
 - flip - default SDL_FLIP_NONE: This will tell SDL3 to flip the image in rendering or not you can set it to ```SDL_FLIP_VERTICAL``` or ```SDL_FLIP_HORIZONTAL```
 
