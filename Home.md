@@ -6,5 +6,5 @@ Welcome! If you’re here you’re probably looking for details on how to use th
 > BIGGER NOTE: Ludas is in its infancy the API is very subject to change!
 
 ## Global -
-
+(Global Variables)[https://github.com/XTCooper11/Ludas/wiki/Global-Variables]
 ## Object Class -
