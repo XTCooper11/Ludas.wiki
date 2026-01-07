@@ -10,6 +10,10 @@ Takes the delta time and calculates the **BASIC PHYSICS** for its object, best u
 std::string GetCurrentState()
 ```
 Returns a string of the current state of any given object use like >> ```LudasOUT(player.GetCurrentState());``` << gives all variables listed
+```cpp
+void PushObject(float xforce, float yforce)
+```
+Allows you to push any active object, doesnt have to have physics >> ```player.PushObject(1,0)``` will push the player 1 on the x axis
 
 ## Rendering
 ```cpp 
