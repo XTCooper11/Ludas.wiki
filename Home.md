@@ -1,4 +1,4 @@
-# Ludas v1 Wiki Home
+# Ludas v0.1 Wiki Home
 Welcome! If you’re here you’re probably looking for details on how to use the current Ludas API.
 
 > NOTE: Ludas is built on SDL3 (which comes with each release) and IS REQUIRED because of that and SDL3 or SDL3-image command is valid with "ludas.h".
@@ -11,3 +11,4 @@ Welcome! If you’re here you’re probably looking for details on how to use th
 ## Object Class -
 [Object Class Variables](https://github.com/XTCooper11/Ludas/wiki/Object-Class-Variables)
 [Object Class Variables](https://github.com/XTCooper11/Ludas/wiki/Object-Class-Functions)
+## Examples -
