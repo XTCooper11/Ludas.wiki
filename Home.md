@@ -7,5 +7,5 @@ Welcome! If you’re here you’re probably looking for details on how to use th
 
 ## Global -
 [Global Variables](https://github.com/XTCooper11/Ludas/wiki/Global-Variables)
-## Object Class -
 [Global Functions](https://github.com/XTCooper11/Ludas/wiki/Global-Functions)
+## Object Class -
