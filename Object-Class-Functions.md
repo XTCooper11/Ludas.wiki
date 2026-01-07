@@ -9,5 +9,5 @@ Returns a string of the current state of any given object use like >> ```LudasOU
 
 ## Rendering
 ```void SetTexturePNG(SDL_Renderer* renderer, const char* file)```
-Allows you to send in the renderer and the path to your **png** file it will set the texture of a object with that picture and automatically setting the width and height of the object use >> ```player.SetTexturePNG(renderer, "player.png");```
+Allows you to send in the renderer and the path to your **png** file it will set the texture of a object with that picture and automatically set the width and height of the object use >> ```player.SetTexturePNG(renderer, "player.png");```
 
