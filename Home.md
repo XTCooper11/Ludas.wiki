@@ -9,3 +9,4 @@ Welcome! If you’re here you’re probably looking for details on how to use th
 [Global Variables](https://github.com/XTCooper11/Ludas/wiki/Global-Variables)
 [Global Functions](https://github.com/XTCooper11/Ludas/wiki/Global-Functions)
 ## Object Class -
+[Object Class Variables](https://github.com/XTCooper11/Ludas/wiki/Object-Class-Variables)
