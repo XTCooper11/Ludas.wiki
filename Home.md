@@ -6,12 +6,12 @@ Welcome! If you’re here you’re probably looking for details on how to use th
 > BIGGER NOTE: Ludas is in its infancy the API is very subject to change!
 
 ## Global -
-[Global Variables](https://github.com/XTCooper11/Ludas/wiki/Global-Variables)
-[Global Functions](https://github.com/XTCooper11/Ludas/wiki/Global-Functions)
+-[Global Variables](https://github.com/XTCooper11/Ludas/wiki/Global-Variables)
+-[Global Functions](https://github.com/XTCooper11/Ludas/wiki/Global-Functions)
 ## Object Class -
-[Object Class Variables](https://github.com/XTCooper11/Ludas/wiki/Object-Class-Variables)
-[Object Class Variables](https://github.com/XTCooper11/Ludas/wiki/Object-Class-Functions)
+-[Object Class Variables](https://github.com/XTCooper11/Ludas/wiki/Object-Class-Variables)
+-[Object Class Variables](https://github.com/XTCooper11/Ludas/wiki/Object-Class-Functions)
 ## Examples -
-[Basic Window Open](https://github.com/XTCooper11/Ludas/wiki/Basic-Window-Open)
+-[Basic Window Open](https://github.com/XTCooper11/Ludas/wiki/Basic-Window-Open)
 ## Misc. -
-[What Rendering API](https://github.com/XTCooper11/Ludas/wiki/What-Rendering-API%3F)
+-[What Rendering API](https://github.com/XTCooper11/Ludas/wiki/What-Rendering-API%3F)
