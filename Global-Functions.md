@@ -7,6 +7,10 @@ void LudasOUT(std::string message)
 ```
 Same as 'SDL_Log()' or 'std::cout << "Hello World";'
 Outputs to the console
+```cpp
+void TerminalFPS()
+```
+Turns the terminal into a debug viewer showing the FPS. **Other Debug functions wont work because it clears the terminal to "update" its values** 
 
 ## Application management
 ```cpp
@@ -22,6 +26,15 @@ void CloseALL(SDL_Renderer* renderer, SDL_Window* window)
 ```
 Closes and destroys the current context by taking in the 'renderer' and the 'window' to destroy them before closing SDL
 
+```cpp
+float GetCenterOf(SDL_Window* window, const char* axis)
+```
+Returns a float of the center of either given axis, use for centering objects >> ```player.xcord = GetCenterOf(window, "x");```
+
+```cpp
+void CapTo240FPS()
+```
+Use at the very end of your main loop to cap the FPS at 240 for stability. It waits to keep at 240 FPS but if hardware starts falling behind it will open the gates and stop slowing down rendering.
 ## States
 ```cpp
 float GetDeltaTime()
@@ -43,3 +56,16 @@ returns a true or false if the current context has been closed this is typically
         }
     }
 ```
+## Collisions
+```cpp
+inline void UpdateCollider(Object& obj)
+```
+Pass in any object ```UpdateCollider(player);``` and it will set its collider values automatically to the width and height of the object.
+```cpp
+inline bool IsCollidingWith(const Object& a, const Object& b)
+```
+Pass in 2 objects and it will return a Boolean if they are colliding.
+```cpp
+inline void CheckFixColliding(Object& a, Object& b)
+```
+This does everything it will automatically check if the 2 objects are colliding and fix it if so. Call this **BEFORE** rendering for the best experience.
