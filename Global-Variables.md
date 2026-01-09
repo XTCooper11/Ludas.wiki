@@ -10,3 +10,8 @@ This is the reference to the renderer powered by one of the rendering API's (ope
 ```cpp
 SDL_Renderer* renderer;
 ```
+
+This is for the new collision system for its boundaries. It has 4 values "MIN_X, MAX_X, MIN_Y, MAX_Y"
+```cpp
+ColliderBarrier
+```
