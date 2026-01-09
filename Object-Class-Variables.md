@@ -15,8 +15,11 @@
 ## State
 - isActive - default true: This tell the renderer and physics that this object is being used
 - affectPhysics - default false: will stop the Physics if you call its physics to update
+- hasCollider - default false" by default objects have no colliders and will be ignored when checking colliders.
+- isStatic - default false: Static objects wont move when collided with, non static items will be pushed. Turn this to true for floors, walls, obstacles, etc.
 
 ## Physics (All Floats)
 - xvel - default 0: The amount of force applied by the physics process in the x to a object can be set to default to always push something in one direction
 - yvel - default 0: The amount of force applied by the physics process in the y to a object can be set to default to always push something in one direction
-- gravity - default -9.8f: Applied to objects to pull them down similarly to well you guessed it gravity, 0 will turn gravity off
+- gravity - default 98.f: Applied to objects to pull them down similarly to well you guessed it gravity, 0 will turn gravity off
+- collider - stores the collider box min's and max's (You probably dont need to interact with this ```UpdateCollider(Object& obj)``` will handle it)
