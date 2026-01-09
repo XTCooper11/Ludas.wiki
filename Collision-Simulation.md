@@ -44,7 +44,7 @@ int main() {
     SDL_Event event;
     bool run = true;
 
-    while (true) {
+    while (run) {
         while (SDL_PollEvent(&event)) {
             if (HasQuit(event)) run = false;
         }
