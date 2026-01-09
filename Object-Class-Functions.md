@@ -29,3 +29,16 @@ void Render(SDL_Renderer* renderer)
 ```
 Takes the renderer and slaps the object down (use in the main game rendering loop) >> ```player.Render(renderer);```
 
+## Input
+```cpp
+void HandleWASD(float speed)
+```
+This will take in a speed and automatically change the position of the object detecting from WASD. Use this in the main game loop. ```player.HandleWASD(4);``` and the player controls are handled for you.
+```cpp
+void HandleArrows(float speed)
+```
+This will take in a speed and automatically change the position of the object detecting from the arrow keys. Use this in the main game loop. ```player.HandleArrows(4);``` and the player controls are handled for you.
+```cpp
+void HandleALLInput(float speed)
+```
+Takes the speed and checks WASD and the arrow keys to move the object for you. ```player.HandleALLInput(4);```
