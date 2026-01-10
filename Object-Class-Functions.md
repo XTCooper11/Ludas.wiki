@@ -21,13 +21,13 @@ Takes the renderer and calculates a objects physics then prepares it for renderi
 
 ## Rendering
 ```cpp 
-void SetTexturePNG(SDL_Renderer* renderer, const char* file)
+void SetTexture(SDL_Renderer* renderer, const char* file)
 ```
-Allows you to send in the renderer and the path to your **png** file it will set the texture of a object with that picture and automatically set the width and height of the object use >> ```player.SetTexturePNG(renderer, "player.png");```
+Sets the texture of any Object with automatically setting the width and height. Supports: AVIF,BMP,GIF,ICO,JPG,JXL,LBM,PCX,PNG,PNM,QOI,SVG,TGA,TIFF,WEBP,XCF,XPM,XV
 ```cpp
-void Render(SDL_Renderer* renderer)
+void Render(SDL_Renderer* renderer, const Camera& cam)
 ```
-Takes the renderer and slaps the object down (use in the main game rendering loop) >> ```player.Render(renderer);```
+Takes the renderer and slaps the object down (use in the main game rendering loop) >> ```player.Render(renderer);``` Takes the camera it needs to render to, very important for those using the Camera system.
 
 ## Input
 ```cpp
