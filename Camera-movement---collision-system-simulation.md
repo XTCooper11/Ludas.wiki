@@ -1,74 +1,84 @@
 # Camera movement + collision system simulation 
 This has a player who can move with WASD and has a smooth camera following it. 2 Objects one is static and wont move the other can be moved by the player.
 ```cpp
-#define LUDAS_INSTANCE // USE THIS
-#include "ludas.h" // AND THIS ONE
+#define LUDAS_INSTANCE
+#include "ludas.h"
 
 int main() {
-    //Initialize Ludas
+    // Initialize Ludas
     if (!StartLudas("Ludas Test", 1200, 1000, LUDAS_EVERYTHING, "vulkan")) {
         return -1;
     }
-    //Create the platform centered in the x but low on the y
-    // remember the y is upside down higher is down
-    Object Platform;
-    Platform.xcord = GetCenterOf(window, "x");
-    Platform.ycord = 800;
+    //Create the player
+    Object Player;
+    Player.xcord = GetCenterOf(window, "x");
+    Player.ycord = 800;
+    Player.SetTexture(renderer, "ludasrect.png");
 
-    //Im using Ludas Logos which can be found in the image folder
-    Platform.SetTexture(renderer, "ludasrect.png"); //use any (Png) image
+    Player.hasCollider = true; // make sure it can interact with things
+    Player.isStatic = false; // we want it to move
+    UpdateCollider(Player);
 
-    Platform.hasCollider = true;
-    UpdateCollider(Platform); // A courtesy setting of the collider
-    Platform.isStatic = true; // We will move it with code and dont want the other object to affect it
+    //Refrence
+    Object Reference; //the static refrence
+    Reference.xcord = GetCenterOf(window, "x");
+    Reference.ycord = 400;
+    Reference.SetTexture(renderer, "ludas.png");
+    Reference.isStatic = true; //dont move
+    Reference.hasCollider = true; // do stop things
 
-    // Now for the box on the platform, same-ish process at the Platform
-    Object block;
-    block.xcord = GetCenterOf(window, "x");
-    block.ycord = 200;
-
-    block.SetTexture(renderer, "ludas.png");
-
-    block.hasCollider = true;
-    UpdateCollider(block);
-    // We DONT want to make it static we want physics
-    block.affectPhysics = true;
+    //Refrence2
+    Object Reference2; // movable refrence
+    Reference2.xcord = GetCenterOf(window, "x") + 700;
+    Reference2.ycord = 400;
+    Reference2.SetTexture(renderer, "ludas.png");
+    Reference2.isStatic = false; // yes move
+    Reference2.hasCollider = true; // yes detect
 
     //Camera
     Camera& cam = mainCamera;
-    cam.x = 300;
-    cam.y = 100;
+    cam.x = Player.xcord;
+    cam.y = Player.ycord;
     mainCamera.zoom = 0.6f;   // zoom out slightly
+    mainCamera.smooth = 6.0f; // cinematic follow
 
-    // declare loop vars
+    // required vars
     SDL_Event event;
     bool run = true;
 
     while (run) {
         while (SDL_PollEvent(&event)) {
-            if (HasQuit(event)) run = false;
+            if (HasQuit(event)) run = false; //check if quit
         }
+        /*
+        IT IS BETTER TO DO PHYSICS BEFORE RENDERING
+        */
 
-        Platform.HandleWASD(0.2); // lets the platform move around
+        //Check all collsions
+        CheckFixColliding(Player, Reference);
+        CheckFixColliding(Player, Reference2);
+        CheckFixColliding(Reference2, Reference);
 
-        // Physics calculations first
-        block.UpdateState(GetDeltaTime());
-        Platform.UpdateState(GetDeltaTime());
-        CheckFixColliding(Platform, block);
+        // Move the player
+        Player.HandleWASD(0.2f);
+        CameraFollowSmooth(cam, Player); // camera follows player
 
-        // Rendering
-        SDL_SetRenderDrawColor(renderer, 30, 30, 30, 255); // Dark background
+        // Rendering starts with clear and BG
+        SDL_SetRenderDrawColor(renderer, 30, 60, 100, 255); // blue
         SDL_RenderClear(renderer);
 
-        block.Render(renderer, mainCamera); // render the block
-        Platform.Render(renderer, mainCamera); // render the platform
+        // Render relative to camera
+        Reference.Render(renderer, cam);        // Order of rendering really doesnt matter
+        Player.Render(renderer, cam);           // only matters for layering
+        Reference2.Render(renderer, cam);       // Things get put on the screen one at a time so the last one will be on the very top
+                                                // Things very first are the bottom, think about the BG when do we do that
+                                                // very first thing
 
-        SDL_RenderPresent(renderer);
+        SDL_RenderPresent(renderer); // render present
     }
-    //close all before exiting
+    // close before stopping
     CloseALL(renderer, window);
     return 0;
-}
 }
 ```
 https://github.com/user-attachments/assets/ddaa0977-30cd-4c0b-badd-e8756a8f0027
