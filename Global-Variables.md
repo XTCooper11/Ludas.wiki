@@ -15,3 +15,8 @@ This is for the new collision system for its boundaries. It has 4 values "MIN_X,
 ```cpp
 ColliderBarrier
 ```
+
+This is the games camera use in Objects render function to tell them to render to what.
+```
+Camera mainCamera
+```
