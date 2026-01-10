@@ -20,3 +20,8 @@ This is the games camera use in Objects render function to tell them to render t
 ```
 Camera mainCamera
 ```
+Camera has a few sub vars:
+- float x = 0.0f; <<< The X of the camera (dont touch naturally)
+- float y = 0.0f; <<< The Y of the camera (dont touch naturally)
+- float zoom = 1.0f; <<< How zoomed in the camera is, play with this number
+- float smooth = 8.0f; <<< How smooth the movement of the camera is
