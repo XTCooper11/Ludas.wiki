@@ -20,7 +20,7 @@ int main() {
     Platform.ycord = 800;
 
     //Im using Ludas Logos which can be found in the image folder
-    Platform.SetTexturePNG(renderer, "ludasrect.png"); //use any (Png) image
+    Platform.SetTexture(renderer, "ludasrect.png"); //use any (Png) image
 
     Platform.hasCollider = true;
     UpdateCollider(Platform); // A courtesy setting of the collider
@@ -30,15 +30,19 @@ int main() {
     Object block;
     block.xcord = GetCenterOf(window, "x");
     block.ycord = 200;
-    
-    block.SetTexturePNG(renderer, "ludas.png");
+
+    block.SetTexture(renderer, "ludas.png");
 
     block.hasCollider = true;
     UpdateCollider(block);
     // We DONT want to make it static we want physics
     block.affectPhysics = true;
-    
-    
+
+    //Camera
+    Camera& cam = mainCamera;
+    cam.x = 300;
+    cam.y = 100;
+    mainCamera.zoom = 0.6f;   // zoom out slightly
 
     // declare loop vars
     SDL_Event event;
@@ -60,8 +64,8 @@ int main() {
         SDL_SetRenderDrawColor(renderer, 30, 30, 30, 255); // Dark background
         SDL_RenderClear(renderer);
 
-        block.Render(renderer); // render the block
-        Platform.Render(renderer); // render the platform
+        block.Render(renderer, mainCamera); // render the block
+        Platform.Render(renderer, mainCamera); // render the platform
 
         SDL_RenderPresent(renderer);
     }
