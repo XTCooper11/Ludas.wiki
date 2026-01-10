@@ -35,6 +35,15 @@ Returns a float of the center of either given axis, use for centering objects >>
 void CapTo240FPS()
 ```
 Use at the very end of your main loop to cap the FPS at 240 for stability. It waits to keep at 240 FPS but if hardware starts falling behind it will open the gates and stop slowing down rendering.
+```cpp
+void CapTo120FPS()
+```
+Same as ```CapTo240FPS()``` but for 120 FPS.
+
+```cpp
+void CapTo60FPS()
+```
+Same as ```CapTo240FPS()``` but for 60 FPS.
 ## States
 ```cpp
 float GetDeltaTime()
@@ -69,3 +78,18 @@ Pass in 2 objects and it will return a Boolean if they are colliding.
 inline void CheckFixColliding(Object& a, Object& b)
 ```
 This does everything it will automatically check if the 2 objects are colliding and fix it if so. Call this **BEFORE** rendering for the best experience.
+
+## Camera
+```cpp
+void CameraHandleWASD(Camera& cam, float speed)
+```
+Input handling for a independent camera, not to be used if following a object.
+
+```cpp
+void CameraFollowObject(Camera& cam, const Object& obj)
+```
+Takes the camera name and a Object and "hard" follows it locking to it.
+```cpp
+inline void CameraFollowSmooth(Camera& cam, const Object& target)
+```
+Same as ```CameraFollowObject(Camera& cam, const Object& obj)``` but follows the Object smoothly with a dragging style.
