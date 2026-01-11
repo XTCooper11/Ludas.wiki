@@ -46,7 +46,7 @@ int main() {
         return -1;
     }
 
-    // make the button
+    // make the text
     LudasTextArea myText;
     myText.Create("Hello World", GetCenterOf(window,"x"), GetCenterOf(window, "y"), font, SDL_Color {255,255,255,255});
 
