@@ -13,7 +13,7 @@ Welcome! If you’re here you’re probably looking for details on how to use th
 - [Fonts](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Fonts)
 - [Buttons](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Buttons)
 - [Text Area](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Text-Area)
-- [Text Input]()
+- [Text Input](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Text-Input)
 - [Slider]()
 - [Progress Bar]()
 ## Examples -
