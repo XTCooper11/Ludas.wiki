@@ -44,7 +44,7 @@ Full Example with button:
 ```cpp
 #define LUDAS_INSTANCE 
 #include "ludas.h"
-#include "ludas_ui.h"
+#include "ludas_ui.h" // Must include for UI
 
 int main() {
     //start Ludas
