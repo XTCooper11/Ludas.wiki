@@ -35,7 +35,7 @@ Full Example with text:
 #include "ludas.h"
 #include "ludas_ui.h"
 
-int main(int argc, char* argv[]) {
+int main() {
     //start Ludas
     if (!StartLudas("Static UI vs Moving World", 1280, 720, LUDAS_EVERYTHING, "auto")) return -1;
     
