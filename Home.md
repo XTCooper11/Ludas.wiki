@@ -15,7 +15,7 @@ Welcome! If you’re here you’re probably looking for details on how to use th
 - [Text Area](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Text-Area)
 - [Text Input](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Text-Input)
 - [Slider](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Slider)
-- [Progress Bar]() (WIP)
+- [Progress Bar](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Progress-Bar)
 ## Examples -
 - [Basic Window Open](https://github.com/XTCooper11/Ludas/wiki/Basic-Window-Open)
 - [Collison Simulation](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Collision-Simulation)
