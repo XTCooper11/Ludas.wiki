@@ -12,7 +12,7 @@ Welcome! If you’re here you’re probably looking for details on how to use th
 ## UI -
 - [Fonts](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Fonts)
 - [Buttons](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Buttons)
-- [Text Area]()
+- [Text Area](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Text-Area)
 - [Text Input]()
 - [Slider]()
 - [Progress Bar]()
