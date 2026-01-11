@@ -46,9 +46,9 @@ Full Example with button:
 #include "ludas.h"
 #include "ludas_ui.h"
 
-int main(int argc, char* argv[]) {
+int main() {
     //start Ludas
-    if (!StartLudas("Static UI vs Moving World", 1280, 720, LUDAS_EVERYTHING, "auto")) return -1;
+    if (!StartLudas("UI Button", 1280, 720, LUDAS_EVERYTHING, "auto")) return -1;
     
     //load font
     TTF_Font* font = TTF_OpenFont("VCR_OSD_MONO.ttf", 24);
