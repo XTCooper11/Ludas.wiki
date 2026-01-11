@@ -11,7 +11,7 @@ Welcome! If you’re here you’re probably looking for details on how to use th
 - [Object Class Variables](https://github.com/XTCooper11/Ludas/wiki/Object-Class-Functions)
 ## UI -
 - [Fonts](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Fonts)
-- [Buttons]()
+- [Buttons](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Buttons)
 - [Text Area]()
 - [Text Input]()
 - [Slider]()
