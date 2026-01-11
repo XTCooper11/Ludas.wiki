@@ -32,18 +32,9 @@ float GetCenterOf(SDL_Window* window, const char* axis)
 Returns a float of the center of either given axis, use for centering objects >> ```player.xcord = GetCenterOf(window, "x");```
 
 ```cpp
-void CapTo240FPS()
+void CapFPS(int cap)
 ```
-Use at the very end of your main loop to cap the FPS at 240 for stability. It waits to keep at 240 FPS but if hardware starts falling behind it will open the gates and stop slowing down rendering.
-```cpp
-void CapTo120FPS()
-```
-Same as ```CapTo240FPS()``` but for 120 FPS.
-
-```cpp
-void CapTo60FPS()
-```
-Same as ```CapTo240FPS()``` but for 60 FPS.
+Insert this at the end of the main loop and put the FPS cap in the function. Standard caps are 60, 120, and 240 but any number can go in.
 ## States
 ```cpp
 float GetDeltaTime()
