@@ -1,4 +1,4 @@
-# Ludas v0.3 Wiki Home
+# Ludas v0.4 Wiki Home
 Welcome! If you’re here you’re probably looking for details on how to use the current Ludas API.
 
 > NOTE: THE LUDAS API IS IN ITS INFANCY AND IS PRONE TO CHANGE
