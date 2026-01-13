@@ -18,7 +18,7 @@ Welcome! If you’re here you’re probably looking for details on how to use th
 ## Examples -
 - [Basic Window Open](https://github.com/XTCooper11/Ludas/wiki/Basic-Window-Open)
 - [Collison Simulation](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Collision-Simulation)
-- [Collision System Simulation](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Camera-movement---collision-system-simulation)
+- [Camera movement + collision system simulation](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Camera-movement---collision-system-simulation)
 ## Misc. -
 - [What Rendering API](https://github.com/XTCooper11/Ludas/wiki/What-Rendering-API%3F)
 - [SDL3 Docs (all functions are valid with Ludas)](https://wiki.libsdl.org/SDL3/FrontPage)
