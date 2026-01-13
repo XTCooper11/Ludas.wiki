@@ -1,4 +1,4 @@
-# Core API
+# Core API Functions
 
 This page contains every function found in `ludas.h`, organized by their role in the engine.
 
