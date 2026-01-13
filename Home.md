@@ -4,8 +4,9 @@ Welcome! If you’re here you’re probably looking for details on how to use th
 > NOTE: THE LUDAS API IS IN ITS INFANCY AND IS PRONE TO CHANGE
 
 ## Core API Functions -
-
+[Core Functions](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Core-API-Functions)
 ## Core API Variable -
+[Core Variables](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Core-API-Variables)
 
 ## UI -
 - [Fonts](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Fonts)
