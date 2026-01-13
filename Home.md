@@ -1,14 +1,12 @@
-# Ludas v0.4 Wiki Home
+# Ludas Framework Wiki
 Welcome! If you’re here you’re probably looking for details on how to use the current Ludas API.
 
 > NOTE: THE LUDAS API IS IN ITS INFANCY AND IS PRONE TO CHANGE
 
-## Global -
-- [Global Variables](https://github.com/XTCooper11/Ludas/wiki/Global-Variables)
-- [Global Functions](https://github.com/XTCooper11/Ludas/wiki/Global-Functions)
-## Object Class -
-- [Object Class Variables](https://github.com/XTCooper11/Ludas/wiki/Object-Class-Variables)
-- [Object Class Variables](https://github.com/XTCooper11/Ludas/wiki/Object-Class-Functions)
+## Core API Functions -
+
+## Core API Variable -
+
 ## UI -
 - [Fonts](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Fonts)
 - [Buttons](https://github.com/The-Ludas-Project/The-Ludas-Framework/wiki/Buttons)
